@@ -1,6 +1,6 @@
 A custom behavior can be useful when the CoordinatorLayout contains non standard elements, which we want to move together with the bottom navigation view. <br /><br />
 For instance, given this example: <br />
-![Custom Behaviors](https://raw.githubusercontent.com/sephiroth74/Material-BottomNavigation/feature/custom_behavior/art/custom_behavior.gif)
+![Custom Behaviors](https://raw.githubusercontent.com/sephiroth74/Material-BottomNavigation/master/art/custom_behavior.gif)
 
 You'll notice that I've used a non standard Floating Action Button. I'm using the [FloatingActionMenu](https://github.com/Clans/FloatingActionButton) component.
 
